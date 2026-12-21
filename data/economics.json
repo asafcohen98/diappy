@@ -1,0 +1,60 @@
+{
+  "note": "Every number is an opening guess unless listed under verified. Replace guesses as quotes arrive (tasks 9 and 10).",
+  "verified": { "retail.diaper": "Huggies Freedom Dry size 4, 3 packs for 110 ILS, December 2026. docs/research.md" },
+  "retail": { "diaper": 1.02, "wipesPack": 7 },
+  "scenarios": {
+    "pilot-S": {
+      "priceInclVat": 189,
+      "vat": 0.18,
+      "diapers": 80,
+      "diaperCost": 0.8644,
+      "wipesPacks": 3,
+      "wipesCost": 5,
+      "samples": 6,
+      "packaging": 18,
+      "packing": 8,
+      "shipping": 30,
+      "paymentFee": 0.015
+    },
+    "pilot-L": {
+      "priceInclVat": 329,
+      "vat": 0.18,
+      "diapers": 160,
+      "diaperCost": 0.8644,
+      "wipesPacks": 6,
+      "wipesCost": 5,
+      "samples": 6,
+      "packaging": 24,
+      "packing": 10,
+      "shipping": 38,
+      "paymentFee": 0.015
+    },
+    "own-label-S": {
+      "priceInclVat": 189,
+      "vat": 0.18,
+      "diapers": 84,
+      "diaperCost": 0.55,
+      "wipesPacks": 3,
+      "wipesCost": 4,
+      "samples": 6,
+      "packaging": 14,
+      "packing": 7,
+      "shipping": 28,
+      "paymentFee": 0.015
+    },
+    "own-label-L": {
+      "priceInclVat": 329,
+      "vat": 0.18,
+      "diapers": 168,
+      "diaperCost": 0.55,
+      "wipesPacks": 6,
+      "wipesCost": 4,
+      "samples": 6,
+      "packaging": 19,
+      "packing": 9,
+      "shipping": 36,
+      "paymentFee": 0.015
+    }
+  },
+  "ownLabel": { "minimumOrder": 50000, "households": 100, "diapersPerDay": 6 }
+}

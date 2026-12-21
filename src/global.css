@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "uniwind";
+@import "heroui-native/styles";
+
+/* The whole look of the app lives in this file. Screens use the names, never raw values. */
+
+/* Fixed tokens: the same in every theme. */
+@theme {
+  /* Names match the fonts loaded in src/app/_layout.tsx. HeroUI needs all four. */
+  --font-normal: "IBMPlexSansHebrew-Regular";
+  --font-medium: "IBMPlexSansHebrew-Medium";
+  --font-semibold: "IBMPlexSansHebrew-SemiBold";
+  --font-bold: "IBMPlexSansHebrew-SemiBold";
+
+  --text-display: 72px;
+  --text-display--line-height: 80px;
+  --text-hero: 42px;
+  --text-hero--line-height: 48px;
+  --text-title: 34px;
+  --text-title--line-height: 40px;
+  --text-heading: 20px;
+  --text-heading--line-height: 28px;
+  --text-body: 17px;
+  --text-body--line-height: 24px;
+  --text-label: 15px;
+  --text-label--line-height: 21px;
+  --text-caption: 13px;
+  --text-caption--line-height: 18px;
+
+  /* Lilac, the only accent. Text on it is ink. */
+  --color-highlight: #cdbdf9;
+  --color-highlight-foreground: #17131f;
+
+  /* Dark areas: welcome, forecast, plan card. */
+  --color-inverse: #17131f;
+  --color-inverse-foreground: #ffffff;
+  --color-inverse-muted: #b9b1cc;
+  --color-inverse-border: #857d99;
+
+  /* Borders that mark something you can press, so they need contrast. */
+  --color-control: #8e879c;
+}
+
+/* HeroUI's own tokens. Changing one restyles every component. */
+@layer theme {
+  :root {
+    @variant light {
+      --background: #ffffff;
+      --foreground: #17131f;
+      --muted: #645e72;
+      --surface: #f5f3f9;
+      --surface-foreground: #17131f;
+      --overlay: #ffffff;
+      --overlay-foreground: #17131f;
+      --accent: #17131f;
+      --accent-foreground: #ffffff;
+      --default: #e6e3ec;
+      --default-foreground: #17131f;
+      --field-background: #ffffff;
+      --field-foreground: #17131f;
+      --field-placeholder: #645e72;
+      --field-border: #8e879c;
+      --border: #e6e3ec;
+      --separator: #e6e3ec;
+      --focus: #7a5bd6;
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "units": "mm",
+  "status": "draft for quotes and samples. Assumes packs of 28; real packs hold about 40, so remeasure first (task 13)",
+  "board": "B flute, about 3 mm, white liners",
+  "assumedPack": {
+    "diapers": 28,
+    "size": [250, 110, 220],
+    "gramsPerDiaper": 27
+  },
+  "boxes": {
+    "S": {
+      "fefco": "03 family",
+      "innerBase": [340, 260, 300],
+      "outerClosed": [354, 274, 306],
+      "blankBase": [952, 872],
+      "blankLid": [520, 440],
+      "diapers": 84,
+      "wipes": 3,
+      "kg": 4.2,
+      "volumetricKg": 5.9,
+      "minCompressionN": 830
+    },
+    "L": {
+      "fefco": "03 family",
+      "innerBase": [510, 340, 300],
+      "outerClosed": [524, 354, 306],
+      "blankBase": [1122, 952],
+      "blankLid": [690, 520],
+      "diapers": 168,
+      "wipes": 6,
+      "kg": 7.9,
+      "volumetricKg": 11.4,
+      "minCompressionN": 1550
+    }
+  },
+  "lidHeight": 83,
+  "handle": {
+    "size": [90, 30],
+    "centreFromRim": 205
+  },
+  "seal": {
+    "size": [44, 150],
+    "tearLineFromTop": 61,
+    "perBox": 2
+  },
+  "graphics": {
+    "recommended": "night",
+    "versions": ["night", "onyx", "pearl"]
+  }
+}

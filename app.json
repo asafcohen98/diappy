@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Diappy",
+    "slug": "diappy",
+    "version": "0.2.0",
+    "scheme": "diappy",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.diappy.app",
+      "supportsTablet": false,
+      "infoPlist": { "CFBundleDevelopmentRegion": "he" }
+    },
+    "android": {
+      "package": "com.diappy.app",
+      "adaptiveIcon": { "foregroundImage": "./assets/icon-foreground.png", "backgroundColor": "#17131F" }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      ["expo-localization", { "supportsRTL": true, "forcesRTL": true, "supportedLocales": ["he"] }],
+      ["expo-splash-screen", { "image": "./assets/splash.png", "imageWidth": 160, "backgroundColor": "#17131F" }]
+    ],
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
+  }
+}
