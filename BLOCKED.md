@@ -1,16 +1,23 @@
-# Blocked: task 2 (Framer waiting list page)
+# Blocked: morning dev run, 2026-12-25
 
-Date: 2026-12-23. Found by the scheduled morning agent.
+No code task was available for the agent today.
 
-## State of the Framer project "Diappy — דף נחיתה" (pa2COLkPi0VMPgVOGR4m)
-The page already has the new brand: wordmark logo, lilac, a single `[מחיר]` price placeholder, signup CTA and form, IBM Plex Sans Hebrew only. I changed nothing.
+## Phase 0 tasks, status todo
+- **1** (both): decide what counts as success in the validation phase. A founders' decision, no code deliverable.
+- **2** (asaf): update the Framer waiting-list page to the new brand. See below.
+- **52** (asaf): run the app on a real phone. Needs a physical device.
+- Tasks 4, 5, 9, 16, 48 belong to `partner`.
 
-## What is not done
-1. **Not published.** Production has no published version; Framer reports the page as "added" and never deployed. The task says "חיים" (live), so someone has to press Publish. I did not publish, because that is outward-facing and was not asked for explicitly.
-2. **Off-palette color.** `#8E73DC` is used 45 times (headline "לבד.", step numbers, price accents, dots). docs/brand.md allows only `#17131F`, `#CDBDF9`, `#AB94EE` and white. Switching to `#AB94EE` lowers text contrast on white, so this needs a founder decision: keep `#8E73DC` for text and add it to brand.md, or change it.
-3. Form destination (where signups go) was not checked.
+## Task 2: Framer page already matches the brand, but the site is not published
+Read the project "Diappy — דף נחיתה" (home page, 3 breakpoints) with the Framer MCP. Nothing to change:
+- Logo: wordmark and character, in the header and footer.
+- Lilac palette (tokens Lilac, Lilac Soft, Lilac Mist, Character) with Ink `#17131F`, font IBM Plex Sans Hebrew.
+- One price placeholder: `[מחיר]`.
+- Signup button ("אני בפנים") and header CTA to `#signup`.
 
-## Also skipped
-- Task 1 (success targets): needs a founder decision.
+The task's done-when says the elements are **live**. The project has no connected domain (`api.domains.list()` returned an empty list). No branch changes are pending on main.
+
+## What is needed from a human
+- Task 2: a founder decides on and approves publishing the site (and connecting a domain). The agent did not publish, since that is public-facing.
+- Task 1: founders confirm or change the targets in `docs/phases.md`.
 - Task 52: needs a physical phone.
-- All other open tasks belong to `partner`.
