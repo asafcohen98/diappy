@@ -1,12 +1,13 @@
-# BLOCKED - 2026-12-26 morning run
+# Blocked: task 2 (Framer waiting list page)
 
-No task could be completed with a code deliverable today.
+Checked 2026-12-29 by the morning agent. No changes were made in Framer.
 
-Open phase-0 tasks for asaf/both (`npm run tasks`):
+## State of the Framer project "Diappy — דף נחיתה" (pa2COLkPi0VMPgVOGR4m)
+Already matches docs/brand.md: wordmark and character logo, lilac palette, one price placeholder `[מחיר]`, signup form with the button "אני בפנים", and a header and hero button that scroll to it.
 
-- **Task 1** (both, due 2026-12-24): decide the phase-0 success targets in `docs/phases.md`. A founders' decision, no code.
-- **Task 2** (asaf, due 2026-12-29): update the Framer waiting-list page. Read-only inspection of project `Diappy — דף נחיתה` shows the page already has the logo (wordmark + symbol), lilac tokens only, a single `[מחיר]` placeholder, and a signup button/form. Nothing left to change in the design. What remains: the project has no connected domain, so I could not confirm it is live, and publishing is outward-facing so I did not do it. Asaf needs to review and publish in Framer, then run `npm run tasks -- set 2 done`.
-- **Task 52** (asaf): run the app on a real phone. Needs physical device.
-- Tasks 4, 5, 9, 16, 48 belong to `partner` or are interviews.
+## What is still missing for "live" (the done-when in tasks/002.md)
+1. The site has never been published. There are no domains and no published version. Publishing needs an explicit go-ahead from Asaf.
+2. The waitlist form has no destination (Framer warning: "Form has no destinations"). Signups would be lost. Asaf needs to choose an email or a Google Sheet.
+3. The copy says "מחיר השקה מיוחד ל־200 הנרשמים הראשונים". No launch price or 200-person cap has been decided (task 8), and phase 0 targets 100 signups. Decide whether to keep this line.
 
-Small copy note for Asaf: the page says "200 הנרשמים הראשונים" while `docs/phases.md` targets 100 signups; confirm after task 1.
+Task 2 stays `todo`. Other tasks: 1 needs both founders, 52 needs a physical phone, so nothing else could be picked up.
